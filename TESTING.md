@@ -46,6 +46,9 @@ fires too eagerly, raise the threshold in Settings > Trigger Conditions.
 
 ## Manual smoke-test checklist
 
+Run before every release. Tracked in Plane as JIG-1 (project JigTail), where the
+same checks are a task list; see [`ROADMAP.md`](ROADMAP.md).
+
 - [ ] **Idle timing**: set idle threshold to 1 minute, leave the machine untouched, confirm
       the popover status text flips from "Waiting for idle" to "Awake — jiggling every Ns"
       within one poll interval (~5–10s) of the threshold.
