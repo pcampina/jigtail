@@ -27,15 +27,9 @@ Plane project: **JigTail** (`JIG`), https://plane.campina.dev/solodev/projects/0
 
 ## Snapshot
 
-Open work items on **30 November 2026**, by module, most urgent first. A convenience for agents without the `plane` server; refresh it with the `/plane` skill.
+Open work items on **1 January 2027**, by module, most urgent first. A convenience for agents without the `plane` server; refresh it with the `/plane` skill.
 
 <!-- snapshot:start -->
-
-### Release checks
-
-| Id | Title | Priority |
-| --- | --- | --- |
-| [JIG-1](https://plane.campina.dev/solodev/browse/JIG-1/) | Run the manual smoke test before a release | Medium |
 
 <!-- snapshot:end -->
 
